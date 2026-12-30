@@ -62,6 +62,19 @@ Sample data for a 12,000 ft deviated well.
 
 Compare the SHA-256 of the file with the table before you install.
 
+## Live data: how a company connects
+
+Live reading is in the Company edition for Android and Windows, and is off until you turn it on. Each company uses its own server, its own address and its own user name and password. WellArc has no server in between.
+
+1. **Ask your data provider:** The mud logging or data company gives you four things: the WITSML address, a user name, a password, and the name of the well. Ask for read-only access, and ask them to allow your network.
+2. **Check the server type:** WellArc reads WITSML STORE servers of version 1.4.1.1 or 1.3.1.1, with a time log. WITSML 2.x (ETP) and WITS Level 0 (serial or TCP) are not read.
+3. **Enter the connection:** Open Live ▸ Monitor and set Source to WITSML. Fill in WITSML URL, User and Password, then press Connect. Example address: https://server.company.com/witsml/wmls.asmx. An http:// address works only with an IP address or a one-word network name, and it is not encrypted.
+4. **Choose the well:** Choose Well, Wellbore and Time Log from the lists that the server sends.
+5. **Check the curves:** WellArc matches each value with a curve by its name and converts its unit. Check the table. Where a unit is missing or unknown, choose it yourself; the value stays empty until you do.
+6. **Start:** Press Start. Live values, alarms, loss and gain, run hours and playback then use the live data. While live is on, bit depth and well depth come from the server and are locked. Your own typed values are not changed.
+
+WellArc only reads: it cannot write to the server. The password is sent only to the address you enter. It is stored, encrypted on your device, only if you tick Remember password. So far the live part has been tested with a simulated server, not with a real one, so please try it with us during the free trial before you rely on it.
+
 ## Licence and use
 
 - **Licence:** the program opens with a licence code for each device. USD 500 for 6 months or USD 1,000 for a year per device, all modules included.
@@ -109,6 +122,19 @@ WellArc برنامج متكامل لهندسة الحفر: مخطط ومسار �
 
 </div>
 
+### البيانات الحية: كيف تتصل الشركة
+
+القراءة الحية موجودة في نسخة الشركات لأندرويد وويندوز، وهي متوقفة حتى تشغّلها. تستخدم كل شركة خادمها وعنوانها واسم المستخدم وكلمة المرور الخاصة بها. لا يوجد خادم وسيط لـ WellArc.
+
+1. **اطلب من مزود البيانات:** تعطيك شركة تسجيل الطين أو شركة البيانات أربعة أشياء: عنوان WITSML واسم المستخدم وكلمة المرور واسم البئر. اطلب صلاحية قراءة فقط، واطلب السماح لشبكتك بالوصول.
+2. **تحقق من نوع الخادم:** يقرأ WellArc خوادم WITSML STORE بالإصدار 1.4.1.1 أو 1.3.1.1 مع سجل زمني. لا يقرأ WITSML 2.x (ETP) ولا WITS Level 0 (التسلسلي أو TCP).
+3. **أدخل بيانات الاتصال:** افتح Live ▸ Monitor واجعل Source على WITSML. املأ WITSML URL وUser وPassword ثم اضغط Connect. مثال للعنوان: https://server.company.com/witsml/wmls.asmx. يعمل عنوان http:// مع عنوان IP أو اسم شبكة من كلمة واحدة فقط، وهو غير مشفر.
+4. **اختر البئر:** اختر Well وWellbore وTime Log من القوائم التي يرسلها الخادم.
+5. **راجع المنحنيات:** يطابق WellArc كل قيمة مع منحنى حسب اسمه ويحوّل وحدته. راجع الجدول. إذا كانت الوحدة ناقصة أو غير معروفة فاخترها بنفسك، وتبقى القيمة فارغة حتى تختارها.
+6. **ابدأ:** اضغط Start. بعدها تستخدم القيم الحية والتنبيهات والفقد والزيادة وساعات التشغيل والإعادة البيانات الحية. أثناء التشغيل الحي يأتي عمق الحافرة وعمق البئر من الخادم ويكونان مقفلين. القيم التي أدخلتها لا تتغير.
+
+يقرأ WellArc فقط ولا يستطيع الكتابة على الخادم. تُرسل كلمة المرور إلى العنوان الذي تدخله فقط، ولا تُحفظ مشفرة على جهازك إلا إذا اخترت Remember password. اختُبر الجزء الحي حتى الآن بخادم محاكاة وليس بخادم حقيقي، لذا نرجو تجربته معنا خلال الفترة المجانية قبل الاعتماد عليه.
+
 ## فارسی
 
 <div dir="rtl">
@@ -139,3 +165,16 @@ WellArc یک نرم‌افزار کامل مهندسی حفاری است: شما
 </div>
 
 © 2026 EK Software. All rights reserved. The files may be downloaded and installed; they may not be changed or redistributed.
+
+### داده‌ی زنده: شرکت چطور وصل می‌شود
+
+خواندن زنده در نسخه‌ی شرکت اندروید و ویندوز است و تا روشنش نکنید خاموش می‌ماند. هر شرکت سرور، نشانی، نام کاربری و رمز خودش را به کار می‌برد. WellArc سرور واسط ندارد.
+
+1. **از شرکت داده بگیرید:** شرکت مادلاگینگ یا شرکت داده چهار چیز می‌دهد: نشانی WITSML، نام کاربری، رمز و نام چاه. دسترسی فقط‌خواندنی بخواهید و بخواهید شبکه‌ی شما را مجاز کنند.
+2. **نوع سرور را بررسی کنید:** WellArc سرور WITSML STORE نسخه‌ی 1.4.1.1 یا 1.3.1.1 را با لاگ زمانی می‌خواند. WITSML 2.x (ETP) و WITS Level 0 (سریال یا TCP) خوانده نمی‌شود.
+3. **مشخصات اتصال را وارد کنید:** Live ▸ Monitor را باز کنید و Source را روی WITSML بگذارید. WITSML URL، User و Password را پر کنید و Connect را بزنید. نمونه‌ی نشانی: https://server.company.com/witsml/wmls.asmx. نشانی http:// فقط با IP یا نام شبکه‌ی یک‌کلمه‌ای کار می‌کند و رمزنگاری ندارد.
+4. **چاه را انتخاب کنید:** Well، Wellbore و Time Log را از فهرست‌هایی که سرور می‌فرستد انتخاب کنید.
+5. **منحنی‌ها را بررسی کنید:** WellArc هر مقدار را از روی نام با یک منحنی جفت و واحدش را تبدیل می‌کند. جدول را بررسی کنید. اگر واحدی نبود یا ناشناخته بود، خودتان انتخاب کنید؛ تا آن زمان مقدار خالی می‌ماند.
+6. **شروع کنید:** Start را بزنید. از آن پس مقدارهای زنده، هشدارها، هرزروی و ورود، ساعت کارکرد و بازپخش از داده‌ی زنده استفاده می‌کنند. تا وقتی زنده روشن است، عمق مته و عمق چاه از سرور می‌آید و قفل است. مقدارهایی که خودتان وارد کرده‌اید عوض نمی‌شود.
+
+WellArc فقط می‌خواند و نمی‌تواند چیزی روی سرور بنویسد. رمز فقط به نشانی‌ای می‌رود که وارد کرده‌اید و فقط اگر Remember password را بزنید، رمزشده روی دستگاه خودتان می‌ماند. بخش زنده تا امروز با سرور شبیه‌سازی‌شده آزمایش شده، نه با سرور واقعی؛ پیش از تکیه بر آن، در دوره‌ی آزمایشی رایگان با ما امتحانش کنید.
