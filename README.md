@@ -4,7 +4,7 @@ Drilling engineering calculations for Android and Windows: hydraulics, well cont
 
 This repository holds the download files and the product page only. The source code is not published.
 
-**[العربية](#العربية)**
+[Product page](https://ebrahimkamyarek-maker.github.io/wellarc/docs/) · **[العربية](https://ebrahimkamyarek-maker.github.io/wellarc/docs/ar.html)**
 
 ## Screens
 
