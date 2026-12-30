@@ -25,7 +25,7 @@ WellArc is a complete drilling engineering program: 3D well schematic and well p
 | **Geology and mud window** | Formation tops, lithology, comparison of wells, prognosis, log interpretation, dip and thickness, pore, fracture and collapse window. |
 | **Reports** | Company man, mud, mud logging and geologist daily reports, with activities, non-productive time, inventory, sign-off and change history. Output in PDF, Word and Excel. |
 | **Pipe tables** | Drill pipe with tool joints, drill collars, casing, liner and tubing sizes. |
-| **AI Advisor, voice and live data** | AI Advisor prepares a question from your well data for an AI service and brings the answer back. Voice commands work offline. Live data can be read from a WITSML server; this part has so far been tested with a simulated server only. |
+| **AI Advisor, voice and live data** | The Assistant answers questions about your well data without internet, carries out commands and gives Excel, PDF and chart files. With your own API key, ChatGPT, Claude, Gemini and other services also work inside the program. You can speak and listen in English, Persian and Arabic; on Android, English voice commands work offline, and Persian and Arabic use the speech service of the phone. Live data can be read from a WITSML server; this part has so far been tested with a simulated server only. |
 
 Help names the source of the formulas, among them API RP 13D and API RP 7G. Units can be oilfield, metric or mixed.
 
@@ -57,8 +57,8 @@ Sample data for a 12,000 ft deviated well.
 
 | System | File | SHA-256 |
 |---|---|---|
-| Android 7 or newer | [WellArc-1.0.0-android.apk](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-android.apk) (81 MB) | `defc84651e4fb8165074136c6924dfdf810d323e4bd45d92761c67d66dc0538b` |
-| Windows | [WellArc-1.0.0-windows-setup.exe](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-windows-setup.exe) (11 MB) | `2282ebe578dbde5675f8a681029b921d2c7f6cc6ea2d9e7b782511a4920f02e4` |
+| Android 7 or newer | [WellArc-1.0.0-android.apk](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-android.apk) (81 MB) | `4832d4ac40f455b89347d9cbb85e7129f44b4711fd30e42993b41efb18c9aa25` |
+| Windows | [WellArc-1.0.0-windows-setup.exe](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-windows-setup.exe) (12 MB) | `4ac0953a21440ee5ffafa69e03e51b4c5ae8545326c8baa79aa297fbff3e0f28` |
 
 Compare the SHA-256 of the file with the table before you install.
 
@@ -109,7 +109,7 @@ WellArc برنامج متكامل لهندسة الحفر: مخطط ومسار �
 | **الجيولوجيا ونافذة الطين** | قمم التكوينات والصخور ومقارنة الآبار والتوقعات وتفسير السجلات والميل والسماكة ونافذة ضغط المسام والتكسير والانهيار. |
 | **التقارير** | تقارير يومية لممثل الشركة والطين وتسجيل الطين والجيولوجي، مع الأنشطة والوقت غير المنتج والمخزون والاعتماد وسجل التغييرات. الإخراج بصيغة PDF وWord وExcel. |
 | **جداول الأنابيب** | أنابيب الحفر مع الوصلات وأعناق الحفر والتغليف والبطانة وأنابيب الإنتاج. |
-| **AI Advisor والأوامر الصوتية والبيانات الحية** | يجهز AI Advisor سؤالًا من بيانات البئر لخدمة ذكاء اصطناعي ثم يعيد الجواب إلى البرنامج. تعمل الأوامر الصوتية دون إنترنت. يمكن قراءة البيانات الحية من خادم WITSML، وقد اختُبر هذا الجزء حتى الآن مع خادم محاكاة فقط. |
+| **AI Advisor والأوامر الصوتية والبيانات الحية** | يجيب المساعد دون إنترنت عن الأسئلة المتعلقة ببيانات البئر، وينفذ الأوامر، ويعطي ملفات Excel وPDF ورسومًا بيانية. وبمفتاح API الخاص بك تعمل ChatGPT وClaude وGemini وخدمات أخرى داخل البرنامج. التحدث والاستماع بالعربية والفارسية والإنجليزية؛ وعلى أندرويد تعمل الأوامر الصوتية الإنجليزية دون إنترنت، وتستخدم العربية والفارسية خدمة الكلام في الهاتف. يمكن قراءة البيانات الحية من خادم WITSML، وقد اختُبر هذا الجزء حتى الآن مع خادم محاكاة فقط. |
 
 - **التنزيل:** [أندرويد 7 أو أحدث](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-android.apk) أو [ويندوز](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-windows-setup.exe)
 - **الترخيص:** لكل حاسوب أو هاتف رمز ترخيص خاص به. سعر البرنامج الكامل 500 دولار أمريكي لستة أشهر أو 1,000 دولار لسنة لكل جهاز، شاملًا جميع الوحدات.
@@ -158,7 +158,7 @@ WellArc یک نرم‌افزار کامل مهندسی حفاری است: شما
 | **زمین‌شناسی و پنجره‌ی گل** | سرسازندها، لیتولوژی، مقایسه‌ی چاه‌ها، پیش‌بینی، تفسیر لاگ، شیب و ضخامت، پنجره‌ی فشار منفذی، شکست و ریزش. |
 | **گزارش‌ها** | گزارش روزانه‌ی Company Man، گل، مادلاگینگ و زمین‌شناس، با فعالیت‌ها، زمان تلف‌شده، موجودی، تأیید و سابقه‌ی تغییر. خروجی PDF، Word و Excel. |
 | **جدول لوله‌ها** | لوله‌ی حفاری با تول‌جوینت، کالر، کیسینگ، لاینر و تیوبینگ. |
-| **AI Advisor، فرمان صوتی و داده‌ی زنده** | AI Advisor از داده‌ی چاه برای سرویس هوش مصنوعی پرسش می‌سازد و پاسخ را به برنامه برمی‌گرداند. فرمان صوتی بدون اینترنت کار می‌کند. داده‌ی زنده از سرور WITSML خوانده می‌شود؛ این بخش تا امروز فقط با سرور شبیه‌سازی‌شده آزمایش شده است. |
+| **AI Advisor، فرمان صوتی و داده‌ی زنده** | دستیار برنامه بدون اینترنت به پرسش درباره‌ی داده‌های چاه جواب می‌دهد، فرمان‌ها را اجرا می‌کند و اکسل، PDF و نمودار می‌دهد. با کلید API خودتان، ChatGPT، Claude، Gemini و سرویس‌های دیگر هم در برنامه کار می‌کنند. گفتن و شنیدن به فارسی، عربی و انگلیسی است؛ در اندروید فرمان صوتی انگلیسی بدون اینترنت و فارسی و عربی با سرویس گفتار گوشی کار می‌کند. داده‌ی زنده از سرور WITSML خوانده می‌شود؛ این بخش تا امروز فقط با سرور شبیه‌سازی‌شده آزمایش شده است. |
 
 ### داده‌ی زنده: شرکت چطور وصل می‌شود
 
