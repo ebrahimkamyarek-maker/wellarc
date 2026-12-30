@@ -83,7 +83,7 @@ WellArc only reads: it cannot write to the server. The password is sent only to 
 - **Requirements:** Android 7 or newer, or Windows. One file has three languages: English, Arabic and Persian. In Arabic, the names of tabs and quantities and the Help section are in English.
 - **Origin and availability:** WellArc is developed in Iran. It is not offered to persons or companies in the United States, or to anyone who may not lawfully buy software from Iran. Buyers elsewhere should check the sanctions and import rules that apply to them.
 - **Source code:** this repository holds the download files and the product page only. The source code is not published.
-- **Questions:** open an [issue](https://github.com/ebrahimkamyarek-maker/wellarc/issues) or write to software.ek2026@gmail.com. Do not post well data in an issue.
+- **Questions:** open an [issue](https://github.com/ebrahimkamyarek-maker/wellarc/issues) or write to software.ek2026@gmail.com or Telegram [@softwareek](https://t.me/softwareek). Do not post well data in an issue.
 - **Use:** results are an engineering aid and do not replace the approved well program.
 
 ## العربية
@@ -113,7 +113,7 @@ WellArc برنامج متكامل لهندسة الحفر: مخطط ومسار �
 
 - **التنزيل:** [أندرويد 7 أو أحدث](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-android.apk) أو [ويندوز](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-windows-setup.exe)
 - **الترخيص:** لكل حاسوب أو هاتف رمز ترخيص خاص به. سعر البرنامج الكامل 500 دولار أمريكي لستة أشهر أو 1,000 دولار لسنة لكل جهاز، شاملًا جميع الوحدات.
-- **تجربة مجانية 30 يومًا:** حتى ثلاثة أجهزة لكل شركة مع فتح جميع الوحدات، ونطلب في المقابل ملاحظات مهندسيكم مكتوبة. راسلنا على software.ek2026@gmail.com واذكر شركتك وبلدك ورمز الجهاز الظاهر في نافذة الترخيص.
+- **تجربة مجانية 30 يومًا:** حتى ثلاثة أجهزة لكل شركة مع فتح جميع الوحدات، ونطلب في المقابل ملاحظات مهندسيكم مكتوبة. راسلنا على software.ek2026@gmail.com أو عبر تيليجرام [@softwareek](https://t.me/softwareek) واذكر شركتك وبلدك ورمز الجهاز الظاهر في نافذة الترخيص.
 - **تقرير التحقق:** [كل فحص ومصدره والفرق الناتج، مع حدود النماذج (PDF بالإنجليزية)](docs/validation.pdf)
 - **اللغة:** ملف واحد بثلاث لغات: العربية والإنجليزية والفارسية. في العربية تبقى أسماء التبويبات والكميات وقسم المساعدة بالإنجليزية.
 - **التوفر:** يُطوَّر WellArc في إيران. لا يُعرض على الأشخاص أو الشركات في الولايات المتحدة، ولا على أي جهة لا يجوز لها قانونًا شراء برمجيات من إيران. على المشترين في البلدان الأخرى التحقق من قواعد العقوبات والاستيراد المطبقة عليهم قبل الطلب.
@@ -139,7 +139,7 @@ WellArc برنامج متكامل لهندسة الحفر: مخطط ومسار �
 
 <div dir="rtl">
 
-WellArc یک نرم‌افزار کامل مهندسی حفاری است: شماتیک و مسیر سه‌بعدی چاه، هیدرولیک و ECD، کنترل چاه، گشتاور و کشش، بهینه‌سازی با MSE و d-exponent، سیمان‌کاری، گل، مادلاگینگ، زمین‌شناسی و گزارش روزانه. یک بار داده‌ی چاه را وارد می‌کنید و همه‌ی بخش‌ها از آن استفاده می‌کنند؛ بدون اینترنت، روی اندروید و ویندوز.
+WellArc یک نرم‌افزار کامل مهندسی حفاری است: شماتیک و مسیر سه‌بعدی چاه، هیدرولیک و ECD، کنترل چاه، گشتاور و کشش، بهینه‌سازی با MSE و d‑exponent، سیمان‌کاری، گل، مادلاگینگ، زمین‌شناسی و گزارش روزانه. یک بار داده‌ی چاه را وارد می‌کنید و همه‌ی بخش‌ها از آن استفاده می‌کنند؛ بدون اینترنت، روی اندروید و ویندوز.
 
 | بخش | شامل |
 |---|---|
@@ -148,8 +148,8 @@ WellArc یک نرم‌افزار کامل مهندسی حفاری است: شما
 | **کنترل چاه** | Kill Sheet به روش حفار، W&W و چاه دریایی، Bullhead، روش حجمی، Lubricate & Bleed، تحمل کیک، تشخیص کیک، Dynamic Kill و بررسی آکومولاتور و BOP. |
 | **حفاری جهت‌دار و مسیر سه‌بعدی** | پیمایش با حداقل انحنا، برنامه در برابر واقعی، نمای افقی و مقطع، نمای سه‌بعدی قابل چرخش، موتور و BHA، برنامه‌ی اسلاید، ضدبرخورد با نمودارهای Ladder، Spider و Travelling Cylinder، چاه امدادی، کنترل کیفیت پیمایش و فایل مسیر WITSML. |
 | **بهینه‌سازی حفاری** | بهترین WOB و RPM از روی داده‌ی خودتان با نقشه‌ی WOB × RPM، آزمون Drill-off، نمودار ROP و MSE، سایش مته، ارتعاش پیچشی، سابقه‌ی مته با درجه‌بندی IADC، خستگی، هزینه‌ی هر فوت و زمان در برابر عمق. |
-| **MSE و d-exponent** | MSE به روش Teale، HMSE و MSE بدون گشتاور، محدوده‌های بازده، d-exponent و dxc اصلاح‌شده در برابر عمق، روند نرمال و تخمین فشار منفذی با روش نسبت Eaton. |
-| **نمودارها** | ROP، WOB، RPM، گشتاور، فشار استندپایپ، دبی، بار قلاب، وزن گل و ECD، d-exponent و MSE در برابر عمق، با بزرگ‌نمایی و خواندن مقدار. |
+| **MSE و d‑exponent** | MSE به روش Teale، HMSE و MSE بدون گشتاور، محدوده‌های بازده، d‑exponent و dxc اصلاح‌شده در برابر عمق، روند نرمال و تخمین فشار منفذی با روش نسبت Eaton. |
+| **نمودارها** | ROP، WOB، RPM، گشتاور، فشار استندپایپ، دبی، بار قلاب، وزن گل و ECD، d‑exponent و MSE در برابر عمق، با بزرگ‌نمایی و خواندن مقدار. |
 | **گشتاور، کشش و طراحی رشته** | بار قلاب، نقطه‌ی خنثی، نمودار Broomstick، راندن کیسینگ، کمانش، خمش، ازدیاد طول، گیر لوله و Free Point، Back-off، جار، دور بحرانی، Ton-Mile، بالابری، طراحی رشته با API RP 7G و Pipe Tally. |
 | **ریمینگ** | حدود کار، سرعت تمیزکاری، ثبت پاس‌ها، RPM و ROP هر پاس و گزارش ریمینگ. |
 | **سیمان‌کاری و طراحی کیسینگ** | سیمان‌کاری اولیه و دومرحله‌ای، طراحی دوغاب و ترکیب، آزمایش‌ها، هیدرولیک عملیات، سنترالایزر، Squeeze، سیمان فوم، پلاگ متعادل، متروکه کردن چاه، طراحی کیسینگ و تیوبینگ، بررسی سه‌محوری و افزایش فشار آنولوس. |
@@ -173,7 +173,7 @@ WellArc یک نرم‌افزار کامل مهندسی حفاری است: شما
 
 WellArc فقط می‌خواند و نمی‌تواند چیزی روی سرور بنویسد. رمز فقط به نشانی‌ای می‌رود که وارد کرده‌اید و فقط اگر Remember password را بزنید، رمزشده روی دستگاه خودتان می‌ماند. بخش زنده تا امروز با سرور شبیه‌سازی‌شده آزمایش شده، نه با سرور واقعی؛ پیش از تکیه بر آن، در دوره‌ی آزمایشی رایگان با ما امتحانش کنید.
 
-[معرفی کامل به فارسی](https://ebrahimkamyarek-maker.github.io/wellarc/docs/fa.html) · تماس: software.ek2026@gmail.com
+[معرفی کامل به فارسی](https://ebrahimkamyarek-maker.github.io/wellarc/docs/fa.html) · پشتیبانی: software.ek2026@gmail.com · تلگرام: [@softwareek](https://t.me/softwareek)
 
 </div>
 
