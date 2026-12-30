@@ -57,8 +57,8 @@ Sample data for a 12,000 ft deviated well.
 
 | System | File | SHA-256 |
 |---|---|---|
-| Android 7 or newer | [WellArc-1.0.0-android.apk](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-android.apk) (81 MB) | `4832d4ac40f455b89347d9cbb85e7129f44b4711fd30e42993b41efb18c9aa25` |
-| Windows | [WellArc-1.0.0-windows-setup.exe](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-windows-setup.exe) (12 MB) | `4ac0953a21440ee5ffafa69e03e51b4c5ae8545326c8baa79aa297fbff3e0f28` |
+| Android 7 or newer | [WellArc-1.0.0-android.apk](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-android.apk) (81 MB) | `dfee45b32144830b1d935fd6ae86c96931705b12a09dab5d50b7821ec3813149` |
+| Windows | [WellArc-1.0.0-windows-setup.exe](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-windows-setup.exe) (12 MB) | `333098452e382be8ae4f7070f337751fc91b6367f5711a57d7802b349a7efd06` |
 
 Compare the SHA-256 of the file with the table before you install.
 
