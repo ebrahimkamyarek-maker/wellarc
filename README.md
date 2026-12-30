@@ -1,10 +1,26 @@
-# WellArc
+# WellArc: drilling engineering software for Android and Windows
 
-Drilling engineering calculations for Android and Windows: hydraulics, well control, directional, torque and drag, cementing, mud, mud logging, optimization and daily reports. The program works offline.
+[![WellArc drilling engineering software](docs/img/social.png)](https://ebrahimkamyarek-maker.github.io/wellarc/docs/)
 
-This repository holds the download files and the product page only. The source code is not published.
+WellArc is an offline drilling calculator and well planning aid for drilling engineers, mud engineers, directional drillers and rig crews. One set of well data feeds every calculation, so you enter the casing, string and mud once.
 
-[Product page](https://ebrahimkamyarek-maker.github.io/wellarc/docs/) · **[العربية](https://ebrahimkamyarek-maker.github.io/wellarc/docs/ar.html)**
+**[Product page](https://ebrahimkamyarek-maker.github.io/wellarc/docs/)** · **[Download](#download)** · **[Validation report](docs/validation.pdf)** · **[العربية](#العربية)** · **[فارسی](#فارسی)**
+
+## What it calculates
+
+| Module | Contents |
+|---|---|
+| Drilling hydraulics | Volumes, pressure losses, ECD, bit and nozzles, hole cleaning, surge and swab |
+| Well control | Kill sheet for the driller's method and wait and weight, subsea, bullheading, volumetric, kick tolerance |
+| Directional drilling | Survey by minimum curvature, motor and BHA, plan and section views, anti-collision |
+| Torque and drag | Hook load, neutral point, stuck pipe, critical speed, buckling |
+| Cementing | Primary jobs, second stage and slurry design |
+| Drilling fluids | Mud properties, weight-up, slugs and mixing |
+| Mud logging | Gas ratios, log plot, losses and gains |
+| Optimization | MSE, d-exponent, bit records, time against depth |
+| Geology and reports | Formation tops, well comparison, daily drilling reports in PDF, Word and Excel |
+
+Help names the source of the formulas, among them API RP 13D and API RP 7G. Units can be oilfield, metric or mixed.
 
 ## Screens
 
@@ -28,6 +44,8 @@ Compare the SHA-256 of the file with the table before you install.
 - **Validation:** [report (PDF)](docs/validation.pdf) with every check, its source, the difference found and the limits of the models.
 - **Requirements:** Android 7 or newer, or Windows. The interface is in English; messages, alerts, settings and licence windows are also in Arabic.
 - **Origin and availability:** WellArc is developed in Iran. It is not offered to persons or companies in the United States, or to anyone who may not lawfully buy software from Iran. Buyers elsewhere should check the sanctions and import rules that apply to them.
+- **Source code:** this repository holds the download files and the product page only. The source code is not published.
+- **Questions:** open an [issue](https://github.com/ebrahimkamyarek-maker/wellarc/issues) or write to software.ek2026@gmail.com. Do not post well data in an issue.
 - **Use:** results are an engineering aid and do not replace the approved well program.
 
 ## العربية
@@ -44,6 +62,16 @@ Compare the SHA-256 of the file with the table before you install.
 - **التوفر:** يُطوَّر WellArc في إيران. لا يُعرض على الأشخاص أو الشركات في الولايات المتحدة، ولا على أي جهة لا يجوز لها قانونًا شراء برمجيات من إيران. على المشترين في البلدان الأخرى التحقق من قواعد العقوبات والاستيراد المطبقة عليهم قبل الطلب.
 
 النتائج أداة هندسية مساعدة ولا تحل محل برنامج البئر المعتمد.
+
+</div>
+
+## فارسی
+
+<div dir="rtl">
+
+WellArc نرم‌افزار مهندسی حفاری برای اندروید و ویندوز است و بدون اینترنت کار می‌کند. هیدرولیک و ECD، کیل‌شیت و کنترل چاه، گشتاور و کشش، حفاری جهت‌دار، سیمان‌کاری، گل حفاری، مادلاگینگ و گزارش روزانه را از یک مجموعه داده‌ی چاه حساب می‌کند.
+
+[معرفی کامل به فارسی](https://ebrahimkamyarek-maker.github.io/wellarc/docs/fa.html) · تماس: software.ek2026@gmail.com
 
 </div>
 
