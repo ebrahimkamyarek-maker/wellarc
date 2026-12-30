@@ -4,6 +4,14 @@ Drilling engineering calculations for Android and Windows: hydraulics, well cont
 
 This repository holds the download files and the product page only. The source code is not published.
 
+**[العربية](#العربية)**
+
+## Screens
+
+Sample data for a 12,000 ft deviated well.
+
+<p><img src="docs/img/schematic.webp" width="180" alt="Well schematic"> <img src="docs/img/hydraulics.webp" width="180" alt="ECD at the bit and the shoe"> <img src="docs/img/killsheet.webp" width="180" alt="Kill sheet"> <img src="docs/img/torque_drag.webp" width="180" alt="Hook load chart"> <img src="docs/img/directional.webp" width="180" alt="Plan and section views"> <img src="docs/img/time_depth.webp" width="180" alt="Time against depth"></p>
+
 ## Download
 
 | System | File | SHA-256 |
@@ -21,5 +29,22 @@ Compare the SHA-256 of the file with the table before you install.
 - **Requirements:** Android 7 or newer, or Windows. The interface is in English; messages, alerts, settings and licence windows are also in Arabic.
 - **Origin and availability:** WellArc is developed in Iran. It is not offered to persons or companies in the United States, or to anyone who may not lawfully buy software from Iran. Buyers elsewhere should check the sanctions and import rules that apply to them.
 - **Use:** results are an engineering aid and do not replace the approved well program.
+
+## العربية
+
+<div dir="rtl">
+
+يحسب WellArc الهيدروليك والتحكم بالبئر والعزم والسحب والسمنتة ومسار البئر من مجموعة واحدة من بيانات البئر. يعمل دون إنترنت على أندرويد وويندوز.
+
+- **التنزيل:** [أندرويد 7 أو أحدث](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-android.apk) أو [ويندوز](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-windows-setup.exe)
+- **الترخيص:** لكل حاسوب أو هاتف رمز ترخيص خاص به. سعر البرنامج الكامل 500 دولار أمريكي لستة أشهر أو 1,000 دولار لسنة لكل جهاز، شاملًا جميع الوحدات.
+- **تجربة مجانية 30 يومًا:** حتى ثلاثة أجهزة لكل شركة مع فتح جميع الوحدات، ونطلب في المقابل ملاحظات مهندسيكم مكتوبة. راسلنا على software.ek2026@gmail.com واذكر شركتك وبلدك ورمز الجهاز الظاهر في نافذة الترخيص.
+- **تقرير التحقق:** [كل فحص ومصدره والفرق الناتج، مع حدود النماذج (PDF بالإنجليزية)](docs/validation.pdf)
+- **اللغة:** واجهة البرنامج بالإنجليزية، والرسائل والتنبيهات والإعدادات ونوافذ الترخيص متاحة بالعربية أيضًا.
+- **التوفر:** يُطوَّر WellArc في إيران. لا يُعرض على الأشخاص أو الشركات في الولايات المتحدة، ولا على أي جهة لا يجوز لها قانونًا شراء برمجيات من إيران. على المشترين في البلدان الأخرى التحقق من قواعد العقوبات والاستيراد المطبقة عليهم قبل الطلب.
+
+النتائج أداة هندسية مساعدة ولا تحل محل برنامج البئر المعتمد.
+
+</div>
 
 © 2026 EK Software. All rights reserved. The files may be downloaded and installed; they may not be changed or redistributed.
