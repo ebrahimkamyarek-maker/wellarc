@@ -57,8 +57,8 @@ Sample data for a 12,000 ft deviated well.
 
 | System | File | SHA-256 |
 |---|---|---|
-| Android 7 or newer | [WellArc-1.0.0-android.apk](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-android.apk) (81 MB) | `e98a74ae983159f29fe6f6ebd0a83ae233239c9e85c817a75dfc26b1882f3a2a` |
-| Windows | [WellArc-1.0.0-windows-setup.exe](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-windows-setup.exe) (12 MB) | `540b999b9c3bbf71dd4bea767bfd773d381fbb976d96bd80d756ef9182974d0c` |
+| Android 7 or newer | [WellArc-1.0.0-android.apk](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-android.apk) (81 MB) | `0128513705fe83c1e24ff31df3c7a9fc3e10ed89968762d48f8fc82826497a99` |
+| Windows | [WellArc-1.0.0-windows-setup.exe](https://github.com/ebrahimkamyarek-maker/wellarc/raw/main/downloads/WellArc-1.0.0-windows-setup.exe) (13 MB) | `25539b02126a06b16649d5931041d295ec931b179ba7f337cbb669edceee33a2` |
 
 Compare the SHA-256 of the file with the table before you install.
 
@@ -80,7 +80,7 @@ WellArc only reads: it cannot write to the server. The password is sent only to 
 - **Licence:** the program opens with a licence code for each device. USD 500 for 6 months or USD 1,000 for a year per device, all modules included.
 - **Free trial:** 30 days on up to three devices for a company, in return for written comments. Write to software.ek2026@gmail.com with the device code shown in the licence window.
 - **Validation:** [report (PDF)](docs/validation.pdf) with every check, its source, the difference found and the limits of the models.
-- **Requirements:** Android 7 or newer, or Windows. One file has three languages: English, Arabic and Persian. In Arabic, the names of tabs and quantities and the Help section are in English.
+- **Requirements:** Android 7 or newer, or Windows. One file has three languages: English, Arabic and Persian. Help is in English, Arabic and Persian; the names of tabs and quantities stay in English.
 - **Origin and availability:** WellArc is developed in Iran. It is not offered to persons or companies in the United States, or to anyone who may not lawfully buy software from Iran. Buyers elsewhere should check the sanctions and import rules that apply to them.
 - **Source code:** this repository holds the download files and the product page only. The source code is not published.
 - **Questions:** open an [issue](https://github.com/ebrahimkamyarek-maker/wellarc/issues) or write to software.ek2026@gmail.com or Telegram [@softwareek](https://t.me/softwareek). Do not post well data in an issue.
@@ -115,7 +115,7 @@ WellArc برنامج متكامل لهندسة الحفر: مخطط ومسار �
 - **الترخيص:** لكل حاسوب أو هاتف رمز ترخيص خاص به. سعر البرنامج الكامل 500 دولار أمريكي لستة أشهر أو 1,000 دولار لسنة لكل جهاز، شاملًا جميع الوحدات.
 - **تجربة مجانية 30 يومًا:** حتى ثلاثة أجهزة لكل شركة مع فتح جميع الوحدات، ونطلب في المقابل ملاحظات مهندسيكم مكتوبة. راسلنا على software.ek2026@gmail.com أو عبر تيليجرام [@softwareek](https://t.me/softwareek) واذكر شركتك وبلدك ورمز الجهاز الظاهر في نافذة الترخيص.
 - **تقرير التحقق:** [كل فحص ومصدره والفرق الناتج، مع حدود النماذج (PDF بالإنجليزية)](docs/validation.pdf)
-- **اللغة:** ملف واحد بثلاث لغات: العربية والإنجليزية والفارسية. في العربية تبقى أسماء التبويبات والكميات وقسم المساعدة بالإنجليزية.
+- **اللغة:** ملف واحد بثلاث لغات: العربية والإنجليزية والفارسية. قسم المساعدة بالعربية والإنجليزية والفارسية، وتبقى أسماء التبويبات والكميات بالإنجليزية.
 - **التوفر:** يُطوَّر WellArc في إيران. لا يُعرض على الأشخاص أو الشركات في الولايات المتحدة، ولا على أي جهة لا يجوز لها قانونًا شراء برمجيات من إيران. على المشترين في البلدان الأخرى التحقق من قواعد العقوبات والاستيراد المطبقة عليهم قبل الطلب.
 
 النتائج أداة هندسية مساعدة ولا تحل محل برنامج البئر المعتمد.
